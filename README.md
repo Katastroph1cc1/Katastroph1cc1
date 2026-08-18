@@ -64,7 +64,6 @@ A full-stack major league analytics environment processing microclimate shifts a
 ---
 
 ## 🎒 Inventory & Certs
-## 🎒 Inventory & Certs
 * 🎓 **B.S. Computer Science** - Southern New Hampshire University (Expected Oct 2027)
 * 📜 **Introduction to Game Design** - Epic Games / Coursera
 * 📜 **Udemy Certifications:** C++, C#, Python
