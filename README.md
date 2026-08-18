@@ -20,11 +20,11 @@
 
 ## 📜 Active Quest Log (Projects)
 
-### 🐈 [Cat Chaos](https://github.com/Katastroph1cc1/CatChaos)
-*A task-management game where the ultimate bosses are my two real-life cats.*
+### 🌲 Operation Ghost State (GAM303 Project)
+*A rapid prototype tactical stealth game set in a dense Canadian forest, featuring precise player movement and specialized stealth mechanics.*
 * **Status:** In Development
-* **Tech:** Unreal Engine / **C++**
-* **Key Feature:** Automated AI cat behavior built in C++ that disrupts player progress—requires "punishment" mechanics to clear tasks.
+* **Tech:** Unreal Engine / **Blueprints**
+* **Key Feature:** Core player movement, custom main menu UI, and event triggers designed to prototype tactical stealth mechanics.
 
 ### 🔫 [Splat (Class Project)](https://github.com/Katastroph1cc1/Splat)
 *A fast-paced arena shooter inspired by **Halo** and **Paintball**, developed as a core academic project.*
@@ -64,7 +64,9 @@ A full-stack major league analytics environment processing microclimate shifts a
 ---
 
 ## 🎒 Inventory & Certs
+## 🎒 Inventory & Certs
 * 🎓 **B.S. Computer Science** - Southern New Hampshire University (Expected Oct 2027)
+* 📜 **Introduction to Game Design** - Epic Games / Coursera
 * 📜 **Udemy Certifications:** C++, C#, Python
 * 📜 **SAP S/4 HANA** - Udemy Certified
 * 📜 **Data Analytics** - Udemy Certified
