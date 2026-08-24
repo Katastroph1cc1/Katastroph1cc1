@@ -61,18 +61,13 @@ A full-stack major league analytics environment processing microclimate shifts a
 * Integrates live MLB boxscores and automated data streams to pull active team starting lineups on the fly.
 * Features a high-fidelity dark-mode user interface engineered with React, Vite, and Tailwind CSS.
 
-🏈 **Draft Beast // Advanced PPR Fantasy Engine**
+🏈 [Draft Beast](https://katastroph1cc1.github.io/DraftBeast/)
 
-*A high-density, interactive single-page web app built for real-time fantasy football drafts and advanced pre-draft analytics.*
+A high-density, interactive single-page web app built for real-time fantasy football drafts and advanced pre-draft analytics.
 
-* **Status:** Deployed & Live
-* **Tech:** JavaScript (ES6+ async/await), HTML5, Tailwind CSS, Sleeper REST API, LocalStorage State Persistence
-* **Live Demo:** [Katastroph1cc1.github.io/draft-beast/](https://Katastroph1cc1.github.io/draft-beast/)
-* **Key Features:**
-  * **Real-time API Sync:** Fetches active rosters and live injury statuses (`Active`, `Q`, `D`, `OUT`, `IR`) via the free public Sleeper API.
-  * **Position-Tailored Advanced Metrics:** Dynamically renders position-specific metrics (QBs: EPA/play & CPOE; RBs: High-Value Touches & xFP; WRs/TEs: First-Read % & YPRR).
-  * **Dynamic Scouting & Profiles:** Contextual deep takeaways for 100% of active players and interactive position-aware career history modals.
-  * **Draft Room Utility:** One-click draft state persistence via `localStorage`, live 12-team round/pick converters, color-coded tiers, and dynamic PPR scoring weight toggles.
+* Built a **real-time API integration** in JavaScript (ES6+) using Sleeper's REST API to synchronize active rosters, depth charts, and live injury designations across 3,000+ players.
+* Features **position-tailored advanced analytics** to dynamically surface EPA/play and CPOE for QBs, High-Value Touches for RBs, and First-Read Target Share for WRs/TEs.
+* Integrates **procedural scouting reports**, interactive multi-year career performance modals, dynamic 12-team round/pick converters, and `localStorage` draft room state persistence.
 
 ---
 
