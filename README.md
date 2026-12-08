@@ -4,86 +4,100 @@
 ---
 
 ## 📊 Player Stats
+
+| **Class** | **Guild / Studio** | **Current Quest** | **Base Location** |
+| :--- | :--- | :--- | :--- |
+| ⚔️ Software & Game Developer | 🧭 **Inner Compass Interactive** (Founder) | 🎓 B.S. Computer Science — Game Dev (Oct 2027) | 📍 Pennsylvania, USA |
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Katastroph1cc1&show_icons=true&theme=tokyonight&hide_border=true" alt="Brandon's GitHub Stats" />
+</p>
+
 ---
 
 ## ⚔️ Skill Tree (Technical Stack)
 
-| **Combat Class** (Languages) | **Specializations** (Game Dev) | **Support Class** (Tools) |
+| **Combat Class** (Languages) | **Specializations** (Game Dev & Graphics) | **Support Class** (Tools & Systems) |
 | :--- | :--- | :--- |
-| 🛡️ **C++** (Primary) | 🎮 **Unreal Engine 5** | 🛠️ **Git / GitHub** |
-| 🐍 **Python** | 🧊 **Blueprints & Physics** | 📊 **Data Analytics** |
-| ☕ **Java** | 👾 **RetroPie Emulation** | 📋 **SAP S/4 HANA** |
-| ⚔️ **C#** | 🎨 **UI/UX Layout Design** | 🧪 **Visual Studio / Jira** |
-| 🛢️ **SQL** | 🕹️ **Game Mechanics** | ☁️ **AWS / Docker** |
+| 🛡️ **C++** (Primary) | 🎮 **Unreal Engine 5** (C++ & Blueprints) | 🛠️ **Git / GitHub** |
+| 🐍 **Python** | 🔺 **OpenGL** (GLAD / GLFW / GLM) | 📊 **Data Analytics & SQL** |
+| ☕ **Java** | 🧊 **3D Lighting, Shaders & Physics** | 📋 **SAP S/4 HANA** |
+| ⚔️ **C#** | 🎨 **UI/UX & Level Layout Design** | 🧪 **Visual Studio / IntelliJ / Eclipse** |
+| 🛢️ **SQL & JavaScript** | 🕹️ **RPG & Arena Combat Systems** | ☁️ **Spring Boot / AWS / Docker** |
 
 ---
 
 ## 📜 Active Quest Log (Projects)
 
-### 🌲 Operation Ghost State (GAM303 Project)
-*A rapid prototype tactical stealth game set in a dense Canadian forest, featuring precise player movement and specialized stealth mechanics.*
-* **Status:** In Development
-* **Tech:** Unreal Engine / **Blueprints**
-* **Key Feature:** Core player movement, custom main menu UI, and event triggers designed to prototype tactical stealth mechanics.
+### 🧭 [Six Feet Under Leveled — Game Design Document](https://github.com/Katastroph1cc1/Six-Feet-Under-Leveled)
+*A compact, third-person open-world medieval fantasy action RPG built under **Inner Compass Interactive**, evolving my custom Python text-based RPG into Unreal Engine 5.*
+- **Status:** Active Flagship Project (Pre-Production / GDD)
+- **Tech:** **Unreal Engine 5** / **C++** / **Blueprints** / **JSON**
+- **Key Features:** Blends *World of Warcraft*-style class combat (**Warrior** Rage, **Mage** Mana, **Rogue** Energy with level-gated skills up to Level 10) and *Breath of the Wild* open-world exploration across **Haelstrom** and the four-district hub city of **Mallow Wind**.
 
-### 🔫 [Splat (Class Project)](https://github.com/Katastroph1cc1/Splat)
-*A fast-paced arena shooter inspired by **Halo** and **Paintball**, developed as a core academic project.*
-* **Status:** In Development
-* **Tech:** Unreal Engine / **Blueprints**
-* **Key Feature:** High-octane competitive mechanics and custom movement systems utilizing visual scripting.
+### 🌲 Operation Ghost State
+*A tactical espionage stealth game prototype set in a dense forest environment, built as an academic project for GAM-303.*
+- **Status:** Completed (Class Project)
+- **Tech:** **Unreal Engine** / **Blueprints**
+- **Key Features:** Custom animated main menu UI, third-person movement, enemy AI perception, and event triggers built for class coursework.
 
-### 🎨 [Draw it or Lose it (Operating Systems)](https://github.com/Katastroph1cc1/Draw-it-or-Lose-it)
-*An Operating Systems project focused on technical requirements and layout architecture. Built using Java to handle system-level specifications.*
-* **Status:** Feature Complete
-* **Tech:** **Java** / OS Principles
-* **Key Feature:** Fully customizable team/player names; focused on extensive code editing and UI/Layout design.
+### 🔫 [Splat](https://github.com/Katastroph1cc1/Splat)
+*A fast-paced first-person arena shooter inspired by **Halo** and **Paintball**, developed as a core class project.*
+- **Status:** Completed (Class Project)
+- **Tech:** **Unreal Engine** / **Blueprints** / **C++**
+- **Key Features:** High-speed arena movement, weapon firing mechanics, AI opponents, and pickup systems built for coursework.
 
-### 🏛️ [Title IV-D Corruption Tracker](https://github.com/Katastroph1cc1/Title-IV-D-Tracker)
-*A C++ desktop application designed to audit federal funding data and track systemic discrepancies.*
-* **Status:** Feature Complete
-* **Tech:** **C++** / Qt Framework
-* **Key Feature:** High-performance data auditing tool utilizing the Qt framework for professional-grade UI and logic.
+### ⚔️ [Text-Based RPG (Original Prototype)](https://github.com/Katastroph1cc1/Python-RPG)
+*The modular, object-oriented Python RPG that served as the mechanical blueprint for **Six Feet Under Leveled**.*
+- **Status:** Feature Complete
+- **Tech:** **Python** / **OOP** / **JSON**
+- **Key Features:** Class-based combat (**Warrior**, **Mage**, **Rogue**), level-gated skill progression (Levels 3, 6, and 9), coordinate-based biome exploration, and JSON save persistence.
 
-### ⚔️ [Text-Based RPG](https://github.com/Katastroph1cc1/Python-RPG)
-*A deep-dive into Python fundamentals through a classic RPG lens.*
-* **Status:** Feature Complete
-* **Tech:** **Python**
-* **Key Feature:** Sophisticated class-based combat systems and procedural world-building built from the ground up.
+### 🎨 [Draw it or Lose it](https://github.com/Katastroph1cc1/Draw-it-or-Lose-it)
+*A Java-based software architecture and operating platforms project focused on design patterns and system specifications.*
+- **Status:** Feature Complete
+- **Tech:** **Java** / **OOP** / **Dropwizard**
+- **Key Features:** Refactored with Singleton and Iterator design patterns, customizable team/player names, and clean UI/layout architecture.
 
-### 🛒 [Project Three: Item Tracker (CS 210)](https://github.com/Katastroph1cc1/Corner-Grocer-Tracker)
-*A C++ Object-Oriented program built for the 'Corner Grocer' to analyze purchase frequencies.*
-* **Tech:** C++ / OOP / File I/O
-* **Key Feature:** Uses **Maps** to manage data, generates histograms, and creates `frequency.dat` backup files.
+### 🏛️ [Title IV-D Precision Forensic Tracker](https://github.com/Katastroph1cc1/Title-IV-D-Tracker)
+*An independent C++ desktop application built to audit agency funding data and track spending discrepancies.*
+- **Status:** Feature Complete
+- **Tech:** **C++** / **Qt Framework** / **CSV**
+- **Key Features:** High-performance data auditing tool featuring business search, category tracking, and CSV export.
+
+### 🛒 [Corner Grocer Item Tracker](https://github.com/Katastroph1cc1/Corner-Grocer-Tracker)
+*A C++ Object-Oriented console utility built to analyze daily item purchase frequencies.*
+- **Status:** Feature Complete
+- **Tech:** **C++** / **OOP** / **File I/O**
+- **Key Features:** Uses `std::map` data structures to track item frequencies, render text histograms, and generate automated `frequency.dat` backups.
 
 ### ⚾ [Vector Park Analytics](https://github.com/Katastroph1cc1/vector-park-analytics)
-A full-stack major league analytics environment processing microclimate shifts and Statcast metrics.
-* Built a **10,000-run Monte Carlo simulation grid** in Python to calculate dynamic, weather-adjusted home run trajectories.
-* Integrates live MLB boxscores and automated data streams to pull active team starting lineups on the fly.
-* Features a high-fidelity dark-mode user interface engineered with React, Vite, and Tailwind CSS.
+*A full-stack major league baseball analytics application processing stadium microclimates and Statcast metrics.*
+- **Status:** Feature Complete
+- **Tech:** **Python** / **React** / **Vite** / **Tailwind CSS**
+- **Key Features:** Runs a **10,000-iteration Monte Carlo simulation** in Python to model weather-adjusted home run probabilities alongside live MLB starting lineups.
 
-🏈 [Draft Beast](https://katastroph1cc1.github.io/DraftBeast/)
-
-A high-density, interactive single-page web app built for real-time fantasy football drafts and advanced pre-draft analytics.
-
-* Built a **real-time API integration** in JavaScript (ES6+) using Sleeper's REST API to synchronize active rosters, depth charts, and live injury designations across 3,000+ players.
-* Features **position-tailored advanced analytics** to dynamically surface EPA/play and CPOE for QBs, High-Value Touches for RBs, and First-Read Target Share for WRs/TEs.
-* Integrates **procedural scouting reports**, interactive multi-year career performance modals, dynamic 12-team round/pick converters, and `localStorage` draft room state persistence.
+### 🏈 [Draft Beast](https://katastroph1cc1.github.io/DraftBeast/)
+*An interactive single-page web application engineered for real-time fantasy football drafts and pre-draft analytics.*
+- **Status:** Feature Complete
+- **Tech:** **JavaScript (ES6+)** / **REST API** / **HTML & CSS**
+- **Key Features:** Integrates Sleeper's live API across 3,000+ NFL players to surface position-specific metrics (EPA/play, CPOE, High-Value Touches, First-Read Target Share) with `localStorage` draft persistence.
 
 ---
 
 ## 🎒 Inventory & Certs
-* 🎓 **B.S. Computer Science** - Southern New Hampshire University (Expected Oct 2027)
-* 📜 **Introduction to Game Design** - Epic Games / Coursera
-* 📜 **Udemy Certifications:** C++, C#, Python
-* 📜 **SAP S/4 HANA** - Udemy Certified
-* 📜 **Data Analytics** - Udemy Certified
+- 🧭 **Founder** — Inner Compass Interactive LLC
+- 🎓 **B.S. Computer Science (Game Development)** — Southern New Hampshire University *(Expected Oct 2027)*
+- 🏅 **Member** — National Society of Leadership and Success (NSLS)
+- 📜 **Introduction to Game Design** — Epic Games / Coursera
+- 📜 **Udemy Certifications:** C++, C#, Python, SQL, SAP S/4 HANA, Data Analytics
 
 ---
 
 ## 📬 Connect with Me
 <p align="left">
-<a href="https://www.linkedin.com/in/brandon-merrell-a1823b18"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:bmerrell10@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/brandon-merrell-a1823b18"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:bmerrell10@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
