@@ -1,5 +1,5 @@
 # 🕹️ Brandon Merrell | Software Engineer & Game Developer
-### "Building immersive worlds with Unreal Engine & solving complex problems with C++, Python, and Java."
+### "Crafting immersive game worlds, full-stack applications, and high-performance code across every layer of the stack."
 
 ---
 
