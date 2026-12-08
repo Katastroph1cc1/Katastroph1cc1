@@ -9,10 +9,6 @@
 | :--- | :--- | :--- | :--- |
 | ⚔️ Software & Game Developer | 🧭 **Inner Compass Interactive** (Founder) | 🎓 B.S. Computer Science — Game Dev (Oct 2027) | 📍 Pennsylvania, USA |
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Katastroph1cc1&show_icons=true&theme=tokyonight&hide_border=true" alt="Brandon's GitHub Stats" />
-</p>
-
 ---
 
 ## ⚔️ Skill Tree (Technical Stack)
@@ -35,7 +31,7 @@
 - **Tech:** **Unreal Engine 5** / **C++** / **Blueprints** / **JSON**
 - **Key Features:** Blends *World of Warcraft*-style class combat (**Warrior** Rage, **Mage** Mana, **Rogue** Energy with level-gated skills up to Level 10) and *Breath of the Wild* open-world exploration across **Haelstrom** and the four-district hub city of **Mallow Wind**.
 
-### 🌲 Operation Ghost State
+### 🌲 [Operation Ghost State](https://github.com/Katastroph1cc1/GhostState303)
 *A tactical espionage stealth game prototype set in a dense forest environment, built as an academic project for GAM-303.*
 - **Status:** Completed (Class Project)
 - **Tech:** **Unreal Engine** / **Blueprints**
